@@ -1,0 +1,11 @@
+round,race,circuit,country,lat,lon,median_pit_s,slow_lap_pct,model_MAE
+1,Bahrain Grand Prix,Bahrain International Circuit,Bahrain,26.0325,50.5106,24.819000000000003,0.0,0.3192585608464297
+2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,Saudi Arabia,21.6319,39.1044,22.129,3.0,0.3599977810324184
+3,Australian Grand Prix,Albert Park Grand Prix Circuit,Australia,-37.8497,144.968,17.995,3.7,0.3774959367305269
+4,Japanese Grand Prix,Suzuka Circuit,Japan,34.8431,136.541,23.358,2.0,0.4904840097705647
+5,Chinese Grand Prix,Shanghai International Circuit,China,31.3389,121.22,22.949,15.8,0.3480186499662831
+6,Miami Grand Prix,Miami International Autodrome,USA,25.9581,-80.2389,22.621000000000002,8.1,0.30662260356031606
+7,Emilia Romagna Grand Prix,Autodromo Enzo e Dino Ferrari,Italy,44.3439,11.7167,30.149,0.1,0.40071528333832673
+8,Monaco Grand Prix,Circuit de Monaco,Monaco,43.7347,7.42056,24.239,1.4,0.6229369881781507
+9,Canadian Grand Prix,Circuit Gilles Villeneuve,Canada,45.5,-73.5228,24.7095,19.5,0.6803313331066393
+10,Spanish Grand Prix,Circuit de Barcelona-Catalunya,Spain,41.57,2.26111,22.3,0.1,0.4002332386267197

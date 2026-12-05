@@ -1,0 +1,314 @@
+round,race,driverId,constructorId,stop,lap,duration_s,rel_s
+1,Bahrain Grand Prix,hulkenberg,haas,1,1,36.604,11.784999999999997
+1,Bahrain Grand Prix,zhou,sauber,1,9,25.208,0.3889999999999958
+1,Bahrain Grand Prix,stroll,aston_martin,1,9,24.418,-0.40100000000000335
+1,Bahrain Grand Prix,ocon,alpine,1,10,24.877,0.05799999999999628
+1,Bahrain Grand Prix,sargeant,williams,1,10,35.729,10.909999999999997
+1,Bahrain Grand Prix,russell,mercedes,1,11,24.778,-0.04100000000000392
+1,Bahrain Grand Prix,leclerc,ferrari,1,11,24.069,-0.7500000000000036
+1,Bahrain Grand Prix,kevin_magnussen,haas,1,11,25.951,1.131999999999998
+1,Bahrain Grand Prix,perez,red_bull,1,12,24.516,-0.3030000000000044
+1,Bahrain Grand Prix,piastri,mclaren,1,12,25.45,0.6309999999999967
+1,Bahrain Grand Prix,hamilton,mercedes,1,12,25.087,0.26799999999999713
+1,Bahrain Grand Prix,gasly,alpine,1,12,29.98,5.160999999999998
+1,Bahrain Grand Prix,bottas,sauber,1,12,26.42,1.600999999999999
+1,Bahrain Grand Prix,norris,mclaren,1,13,24.205,-0.6140000000000043
+1,Bahrain Grand Prix,ricciardo,rb,1,13,24.988,0.16899999999999693
+1,Bahrain Grand Prix,sainz,ferrari,1,14,24.474,-0.3450000000000024
+1,Bahrain Grand Prix,tsunoda,rb,1,14,24.724,-0.09500000000000242
+1,Bahrain Grand Prix,alonso,aston_martin,1,15,24.786,-0.03300000000000125
+1,Bahrain Grand Prix,albon,williams,1,15,24.681,-0.13800000000000168
+1,Bahrain Grand Prix,max_verstappen,red_bull,1,17,25.064,0.24499999999999744
+1,Bahrain Grand Prix,hulkenberg,haas,2,20,24.768,-0.05100000000000193
+1,Bahrain Grand Prix,stroll,aston_martin,2,27,24.545,-0.2740000000000009
+1,Bahrain Grand Prix,zhou,sauber,2,28,25.094,0.2749999999999986
+1,Bahrain Grand Prix,sargeant,williams,2,28,25.07,0.25099999999999767
+1,Bahrain Grand Prix,ocon,alpine,2,30,25.145,0.32599999999999696
+1,Bahrain Grand Prix,russell,mercedes,2,31,24.866,0.046999999999997044
+1,Bahrain Grand Prix,gasly,alpine,2,31,26.462,1.6429999999999971
+1,Bahrain Grand Prix,kevin_magnussen,haas,2,32,24.446,-0.3730000000000011
+1,Bahrain Grand Prix,norris,mclaren,2,33,24.705,-0.11400000000000432
+1,Bahrain Grand Prix,hamilton,mercedes,2,33,24.094,-0.7250000000000014
+1,Bahrain Grand Prix,leclerc,ferrari,2,34,24.136,-0.6830000000000034
+1,Bahrain Grand Prix,piastri,mclaren,2,34,24.852,0.0329999999999977
+1,Bahrain Grand Prix,tsunoda,rb,2,34,24.324,-0.495000000000001
+1,Bahrain Grand Prix,sainz,ferrari,2,35,23.866,-0.953000000000003
+1,Bahrain Grand Prix,ricciardo,rb,2,35,24.856,0.036999999999999034
+1,Bahrain Grand Prix,perez,red_bull,2,36,24.563,-0.2560000000000038
+1,Bahrain Grand Prix,albon,williams,2,36,24.61,-0.20900000000000318
+1,Bahrain Grand Prix,max_verstappen,red_bull,2,37,24.209,-0.610000000000003
+1,Bahrain Grand Prix,alonso,aston_martin,2,41,25.109,0.28999999999999915
+1,Bahrain Grand Prix,sargeant,williams,3,40,25.346,0.5269999999999975
+1,Bahrain Grand Prix,hulkenberg,haas,3,41,24.387,-0.43200000000000216
+1,Bahrain Grand Prix,gasly,alpine,3,43,25.24,0.4209999999999958
+2,Saudi Arabian Grand Prix,max_verstappen,red_bull,1,7,20.607,-1.522000000000002
+2,Saudi Arabian Grand Prix,perez,red_bull,1,7,22.196,0.06700000000000017
+2,Saudi Arabian Grand Prix,leclerc,ferrari,1,7,23.419,1.2899999999999991
+2,Saudi Arabian Grand Prix,piastri,mclaren,1,7,21.427,-0.7020000000000017
+2,Saudi Arabian Grand Prix,alonso,aston_martin,1,7,22.129,0.0
+2,Saudi Arabian Grand Prix,russell,mercedes,1,7,21.013,-1.1159999999999997
+2,Saudi Arabian Grand Prix,bearman,ferrari,1,7,22.457,0.3279999999999994
+2,Saudi Arabian Grand Prix,tsunoda,rb,1,7,21.694,-0.4350000000000023
+2,Saudi Arabian Grand Prix,albon,williams,1,7,21.723,-0.40600000000000236
+2,Saudi Arabian Grand Prix,kevin_magnussen,haas,1,7,21.46,-0.6690000000000005
+2,Saudi Arabian Grand Prix,ocon,alpine,1,7,22.502,0.37299999999999756
+2,Saudi Arabian Grand Prix,bottas,sauber,1,7,22.795,0.6660000000000004
+2,Saudi Arabian Grand Prix,sargeant,williams,1,7,23.645,1.5159999999999982
+2,Saudi Arabian Grand Prix,hulkenberg,haas,1,33,21.035,-1.0940000000000012
+2,Saudi Arabian Grand Prix,bottas,sauber,2,35,23.281,1.1519999999999975
+2,Saudi Arabian Grand Prix,hamilton,mercedes,1,36,20.17,-1.9589999999999996
+2,Saudi Arabian Grand Prix,norris,mclaren,1,37,22.211,0.08199999999999719
+3,Australian Grand Prix,ricciardo,rb,1,5,18.265,0.2699999999999996
+3,Australian Grand Prix,albon,williams,1,6,17.755,-0.240000000000002
+3,Australian Grand Prix,zhou,sauber,1,6,19.032,1.036999999999999
+3,Australian Grand Prix,hamilton,mercedes,1,7,17.596,-0.3990000000000009
+3,Australian Grand Prix,kevin_magnussen,haas,1,7,18.301,0.3059999999999974
+3,Australian Grand Prix,russell,mercedes,1,8,18.046,0.05099999999999838
+3,Australian Grand Prix,stroll,aston_martin,1,8,17.901,-0.0940000000000012
+3,Australian Grand Prix,leclerc,ferrari,1,9,17.409,-0.5860000000000021
+3,Australian Grand Prix,piastri,mclaren,1,9,17.573,-0.4220000000000006
+3,Australian Grand Prix,tsunoda,rb,1,9,18.523,0.5279999999999987
+3,Australian Grand Prix,ocon,alpine,1,9,18.287,0.29199999999999804
+3,Australian Grand Prix,norris,mclaren,1,14,17.776,-0.2190000000000012
+3,Australian Grand Prix,perez,red_bull,1,14,18.112,0.11699999999999733
+3,Australian Grand Prix,sainz,ferrari,1,16,17.599,-0.3960000000000008
+3,Australian Grand Prix,ocon,alpine,2,16,30.626,12.631
+3,Australian Grand Prix,alonso,aston_martin,1,17,18.16,0.16499999999999915
+3,Australian Grand Prix,hulkenberg,haas,1,17,18.32,0.3249999999999993
+3,Australian Grand Prix,gasly,alpine,1,17,20.316,2.320999999999998
+3,Australian Grand Prix,albon,williams,2,27,17.745,-0.25
+3,Australian Grand Prix,ricciardo,rb,2,29,17.751,-0.24399999999999977
+3,Australian Grand Prix,kevin_magnussen,haas,2,33,18.151,0.1559999999999988
+3,Australian Grand Prix,leclerc,ferrari,2,34,17.308,-0.6870000000000012
+3,Australian Grand Prix,perez,red_bull,2,35,17.222,-0.7729999999999997
+3,Australian Grand Prix,hulkenberg,haas,2,35,18.145,0.14999999999999858
+3,Australian Grand Prix,zhou,sauber,2,35,36.866,18.871
+3,Australian Grand Prix,tsunoda,rb,2,36,17.535,-0.46000000000000085
+3,Australian Grand Prix,bottas,sauber,2,36,18.938,0.9429999999999978
+3,Australian Grand Prix,stroll,aston_martin,2,37,17.977,-0.018000000000000682
+3,Australian Grand Prix,piastri,mclaren,2,39,18.533,0.5380000000000003
+3,Australian Grand Prix,norris,mclaren,2,40,17.653,-0.3420000000000023
+3,Australian Grand Prix,sainz,ferrari,2,41,17.74,-0.25500000000000256
+3,Australian Grand Prix,alonso,aston_martin,2,41,17.995,0.0
+3,Australian Grand Prix,gasly,alpine,2,41,17.682,-0.3130000000000024
+3,Australian Grand Prix,ocon,alpine,3,42,18.007,0.012000000000000455
+3,Australian Grand Prix,russell,mercedes,2,45,17.964,-0.03100000000000236
+4,Japanese Grand Prix,hulkenberg,haas,2,5,23.622,0.26399999999999935
+4,Japanese Grand Prix,bottas,sauber,2,6,24.824,1.466000000000001
+4,Japanese Grand Prix,tsunoda,rb,2,7,23.358,0.0
+4,Japanese Grand Prix,zhou,sauber,2,7,23.91,0.5519999999999996
+4,Japanese Grand Prix,norris,mclaren,2,11,23.049,-0.30900000000000105
+4,Japanese Grand Prix,zhou,sauber,3,11,26.653,3.294999999999998
+4,Japanese Grand Prix,piastri,mclaren,2,12,23.42,0.062000000000001165
+4,Japanese Grand Prix,stroll,aston_martin,2,12,23.358,0.0
+4,Japanese Grand Prix,alonso,aston_martin,2,13,22.998,-0.35999999999999943
+4,Japanese Grand Prix,perez,red_bull,2,15,22.99,-0.3680000000000021
+4,Japanese Grand Prix,sainz,ferrari,2,15,23.136,-0.2220000000000013
+4,Japanese Grand Prix,max_verstappen,red_bull,2,16,23.177,-0.18100000000000094
+4,Japanese Grand Prix,gasly,alpine,2,16,23.844,0.48600000000000065
+4,Japanese Grand Prix,ocon,alpine,2,19,23.394,0.03599999999999781
+4,Japanese Grand Prix,russell,mercedes,2,22,23.577,0.2190000000000012
+4,Japanese Grand Prix,kevin_magnussen,haas,2,22,26.198,2.84
+4,Japanese Grand Prix,bottas,sauber,3,22,25.946,2.588000000000001
+4,Japanese Grand Prix,sargeant,williams,2,22,25.53,2.1720000000000006
+4,Japanese Grand Prix,tsunoda,rb,3,22,23.486,0.1280000000000001
+4,Japanese Grand Prix,stroll,aston_martin,3,22,23.238,-0.120000000000001
+4,Japanese Grand Prix,hamilton,mercedes,2,23,23.333,-0.02500000000000213
+4,Japanese Grand Prix,leclerc,ferrari,2,26,23.285,-0.0730000000000004
+4,Japanese Grand Prix,norris,mclaren,3,26,23.232,-0.12600000000000122
+4,Japanese Grand Prix,piastri,mclaren,3,32,22.848,-0.5100000000000016
+4,Japanese Grand Prix,gasly,alpine,3,32,23.102,-0.2560000000000002
+4,Japanese Grand Prix,perez,red_bull,3,33,22.956,-0.402000000000001
+4,Japanese Grand Prix,alonso,aston_martin,3,33,23.157,-0.2010000000000005
+4,Japanese Grand Prix,hulkenberg,haas,3,33,23.993,0.634999999999998
+4,Japanese Grand Prix,ocon,alpine,3,33,24.181,0.8230000000000004
+4,Japanese Grand Prix,max_verstappen,red_bull,3,34,23.234,-0.12399999999999878
+4,Japanese Grand Prix,stroll,aston_martin,4,34,22.911,-0.4469999999999992
+4,Japanese Grand Prix,sargeant,williams,3,34,24.22,0.8619999999999983
+4,Japanese Grand Prix,sainz,ferrari,3,36,23.591,0.23300000000000054
+4,Japanese Grand Prix,russell,mercedes,3,37,22.991,-0.3670000000000009
+4,Japanese Grand Prix,hamilton,mercedes,3,39,23.956,0.597999999999999
+4,Japanese Grand Prix,sargeant,williams,4,41,23.287,-0.0710000000000015
+5,Chinese Grand Prix,hulkenberg,haas,1,8,23.004,0.054999999999999716
+5,Chinese Grand Prix,tsunoda,rb,1,8,23.16,0.21099999999999852
+5,Chinese Grand Prix,zhou,sauber,1,8,23.362,0.4129999999999967
+5,Chinese Grand Prix,stroll,aston_martin,1,9,23.823,0.8739999999999988
+5,Chinese Grand Prix,bottas,sauber,1,9,22.949,0.0
+5,Chinese Grand Prix,ocon,alpine,1,9,23.156,0.2069999999999972
+5,Chinese Grand Prix,albon,williams,1,9,23.273,0.32399999999999807
+5,Chinese Grand Prix,hamilton,mercedes,1,9,22.518,-0.43100000000000094
+5,Chinese Grand Prix,alonso,aston_martin,1,11,23.049,0.09999999999999787
+5,Chinese Grand Prix,russell,mercedes,1,11,22.415,-0.5340000000000025
+5,Chinese Grand Prix,gasly,alpine,1,11,39.712,16.763
+5,Chinese Grand Prix,sargeant,williams,1,12,23.229,0.2799999999999976
+5,Chinese Grand Prix,max_verstappen,red_bull,1,13,22.456,-0.4930000000000021
+5,Chinese Grand Prix,perez,red_bull,1,13,22.027,-0.9220000000000006
+5,Chinese Grand Prix,ricciardo,rb,1,14,22.598,-0.35100000000000264
+5,Chinese Grand Prix,piastri,mclaren,1,16,22.673,-0.27600000000000335
+5,Chinese Grand Prix,sainz,ferrari,1,17,22.629,-0.3200000000000003
+5,Chinese Grand Prix,kevin_magnussen,haas,1,17,22.974,0.02499999999999858
+5,Chinese Grand Prix,leclerc,ferrari,1,21,22.36,-0.5890000000000022
+5,Chinese Grand Prix,stroll,aston_martin,2,21,22.911,-0.038000000000000256
+5,Chinese Grand Prix,hamilton,mercedes,2,21,22.662,-0.2870000000000026
+5,Chinese Grand Prix,norris,mclaren,1,22,22.161,-0.7880000000000003
+5,Chinese Grand Prix,max_verstappen,red_bull,2,23,22.27,-0.679000000000002
+5,Chinese Grand Prix,perez,red_bull,2,23,22.371,-0.578000000000003
+5,Chinese Grand Prix,alonso,aston_martin,2,23,22.687,-0.26200000000000045
+5,Chinese Grand Prix,russell,mercedes,2,23,22.707,-0.24200000000000088
+5,Chinese Grand Prix,hulkenberg,haas,2,23,23.336,0.3869999999999969
+5,Chinese Grand Prix,ocon,alpine,2,23,23.208,0.2589999999999968
+5,Chinese Grand Prix,tsunoda,rb,2,23,22.387,-0.5620000000000012
+5,Chinese Grand Prix,albon,williams,2,23,23.6,0.6509999999999998
+5,Chinese Grand Prix,zhou,sauber,2,23,25.61,2.660999999999998
+5,Chinese Grand Prix,gasly,alpine,2,23,23.987,1.0379999999999967
+5,Chinese Grand Prix,piastri,mclaren,2,24,22.262,-0.6870000000000012
+5,Chinese Grand Prix,sargeant,williams,2,24,22.684,-0.26500000000000057
+5,Chinese Grand Prix,kevin_magnussen,haas,2,27,25.727,2.7779999999999987
+5,Chinese Grand Prix,stroll,aston_martin,4,35,34.777,11.828
+5,Chinese Grand Prix,gasly,alpine,3,38,22.836,-0.1130000000000031
+5,Chinese Grand Prix,zhou,sauber,3,40,23.252,0.30299999999999727
+5,Chinese Grand Prix,alonso,aston_martin,3,43,23.179,0.22999999999999687
+6,Miami Grand Prix,albon,williams,1,10,22.828,0.2069999999999972
+6,Miami Grand Prix,stroll,aston_martin,1,11,23.038,0.41699999999999804
+6,Miami Grand Prix,sargeant,williams,1,11,22.611,-0.010000000000001563
+6,Miami Grand Prix,bottas,sauber,1,11,23.73,1.1089999999999982
+6,Miami Grand Prix,hulkenberg,haas,1,12,23.055,0.4339999999999975
+6,Miami Grand Prix,gasly,alpine,1,12,22.466,-0.15500000000000114
+6,Miami Grand Prix,perez,red_bull,1,17,21.695,-0.9260000000000019
+6,Miami Grand Prix,leclerc,ferrari,1,19,21.825,-0.7960000000000029
+6,Miami Grand Prix,ocon,alpine,1,22,22.663,0.04199999999999804
+6,Miami Grand Prix,alonso,aston_martin,1,22,22.374,-0.24700000000000344
+6,Miami Grand Prix,kevin_magnussen,haas,1,22,23.265,0.6439999999999984
+6,Miami Grand Prix,max_verstappen,red_bull,1,23,22.187,-0.43400000000000105
+6,Miami Grand Prix,russell,mercedes,1,24,22.8,0.1789999999999985
+6,Miami Grand Prix,hamilton,mercedes,1,26,22.107,-0.5140000000000029
+6,Miami Grand Prix,piastri,mclaren,1,27,22.216,-0.40500000000000114
+6,Miami Grand Prix,sainz,ferrari,1,27,22.805,0.1839999999999975
+6,Miami Grand Prix,perez,red_bull,2,28,22.396,-0.22500000000000142
+6,Miami Grand Prix,tsunoda,rb,1,28,22.153,-0.4680000000000035
+6,Miami Grand Prix,zhou,sauber,1,28,23.017,0.39599999999999724
+6,Miami Grand Prix,ricciardo,rb,1,28,22.54,-0.08100000000000307
+6,Miami Grand Prix,hulkenberg,haas,2,28,22.487,-0.1340000000000039
+6,Miami Grand Prix,stroll,aston_martin,2,28,22.631,0.00999999999999801
+6,Miami Grand Prix,kevin_magnussen,haas,2,28,29.727,7.105999999999998
+6,Miami Grand Prix,norris,mclaren,1,29,22.041,-0.5800000000000018
+6,Miami Grand Prix,bottas,sauber,2,29,22.765,0.14399999999999835
+6,Miami Grand Prix,kevin_magnussen,haas,3,31,30.732,8.110999999999997
+6,Miami Grand Prix,piastri,mclaren,2,40,30.409,7.787999999999997
+6,Miami Grand Prix,albon,williams,2,53,22.567,-0.054000000000002046
+7,Emilia Romagna Grand Prix,alonso,aston_martin,1,7,31.368,1.2189999999999976
+7,Emilia Romagna Grand Prix,albon,williams,1,8,30.05,-0.0990000000000002
+7,Emilia Romagna Grand Prix,gasly,alpine,1,8,30.081,-0.06800000000000139
+7,Emilia Romagna Grand Prix,bottas,sauber,1,8,30.24,0.09099999999999753
+7,Emilia Romagna Grand Prix,albon,williams,2,9,33.179,3.030000000000001
+7,Emilia Romagna Grand Prix,ricciardo,rb,1,11,30.068,-0.08099999999999952
+7,Emilia Romagna Grand Prix,tsunoda,rb,1,12,29.628,-0.5210000000000008
+7,Emilia Romagna Grand Prix,hulkenberg,haas,1,13,29.749,-0.40000000000000213
+7,Emilia Romagna Grand Prix,russell,mercedes,1,21,29.664,-0.48499999999999943
+7,Emilia Romagna Grand Prix,norris,mclaren,1,22,29.956,-0.1930000000000014
+7,Emilia Romagna Grand Prix,piastri,mclaren,1,23,29.77,-0.37900000000000134
+7,Emilia Romagna Grand Prix,max_verstappen,red_bull,1,24,30.416,0.26699999999999946
+7,Emilia Romagna Grand Prix,albon,williams,3,23,38.413,8.263999999999996
+7,Emilia Romagna Grand Prix,leclerc,ferrari,1,25,30.149,0.0
+7,Emilia Romagna Grand Prix,ocon,alpine,1,25,30.659,0.509999999999998
+7,Emilia Romagna Grand Prix,sainz,ferrari,1,27,30.508,0.3589999999999982
+7,Emilia Romagna Grand Prix,hamilton,mercedes,1,27,29.547,-0.6020000000000003
+7,Emilia Romagna Grand Prix,albon,williams,4,28,31.131,0.9819999999999993
+7,Emilia Romagna Grand Prix,gasly,alpine,2,30,30.654,0.504999999999999
+7,Emilia Romagna Grand Prix,sargeant,williams,1,31,31.085,0.9359999999999999
+7,Emilia Romagna Grand Prix,zhou,sauber,1,33,30.244,0.09499999999999886
+7,Emilia Romagna Grand Prix,perez,red_bull,1,37,29.669,-0.4800000000000004
+7,Emilia Romagna Grand Prix,stroll,aston_martin,1,37,29.971,-0.17800000000000082
+7,Emilia Romagna Grand Prix,kevin_magnussen,haas,1,37,31.302,1.1529999999999987
+7,Emilia Romagna Grand Prix,alonso,aston_martin,2,40,30.483,0.33399999999999963
+7,Emilia Romagna Grand Prix,russell,mercedes,2,52,29.605,-0.5440000000000005
+7,Emilia Romagna Grand Prix,alonso,aston_martin,3,59,29.931,-0.21799999999999997
+8,Monaco Grand Prix,bottas,sauber,2,15,24.239,0.0
+8,Monaco Grand Prix,stroll,aston_martin,2,42,24.132,-0.10699999999999932
+8,Monaco Grand Prix,stroll,aston_martin,3,48,28.211,3.9719999999999978
+8,Monaco Grand Prix,hamilton,mercedes,2,51,24.232,-0.0070000000000014495
+8,Monaco Grand Prix,max_verstappen,red_bull,2,52,23.813,-0.42600000000000193
+8,Monaco Grand Prix,sargeant,williams,2,57,24.384,0.14499999999999957
+8,Monaco Grand Prix,zhou,sauber,2,70,24.367,0.1280000000000001
+9,Canadian Grand Prix,kevin_magnussen,haas,1,7,30.472,5.762500000000003
+9,Canadian Grand Prix,hulkenberg,haas,1,12,24.233,-0.4764999999999979
+9,Canadian Grand Prix,zhou,sauber,1,24,25.598,0.8885000000000005
+9,Canadian Grand Prix,max_verstappen,red_bull,1,25,24.306,-0.4034999999999975
+9,Canadian Grand Prix,russell,mercedes,1,25,24.044,-0.665499999999998
+9,Canadian Grand Prix,piastri,mclaren,1,25,23.977,-0.7324999999999982
+9,Canadian Grand Prix,alonso,aston_martin,1,25,25.788,1.0785000000000018
+9,Canadian Grand Prix,hamilton,mercedes,1,25,23.762,-0.947499999999998
+9,Canadian Grand Prix,stroll,aston_martin,1,25,24.284,-0.42549999999999955
+9,Canadian Grand Prix,albon,williams,1,25,24.753,0.04350000000000165
+9,Canadian Grand Prix,leclerc,ferrari,1,25,24.031,-0.6784999999999997
+9,Canadian Grand Prix,sainz,ferrari,1,25,27.626,2.9165000000000028
+9,Canadian Grand Prix,kevin_magnussen,haas,2,25,26.794,2.084500000000002
+9,Canadian Grand Prix,gasly,alpine,1,25,24.911,0.2015000000000029
+9,Canadian Grand Prix,perez,red_bull,1,25,33.762,9.052500000000002
+9,Canadian Grand Prix,hulkenberg,haas,2,25,24.668,-0.041499999999999204
+9,Canadian Grand Prix,norris,mclaren,1,26,23.423,-1.2865000000000002
+9,Canadian Grand Prix,ricciardo,rb,1,26,30.298,5.5885
+9,Canadian Grand Prix,leclerc,ferrari,3,31,24.629,-0.08049999999999713
+9,Canadian Grand Prix,gasly,alpine,2,40,24.408,-0.3014999999999972
+9,Canadian Grand Prix,kevin_magnussen,haas,3,41,24.833,0.12349999999999994
+9,Canadian Grand Prix,bottas,sauber,1,42,24.929,0.21950000000000003
+9,Canadian Grand Prix,hamilton,mercedes,2,43,24.226,-0.4834999999999994
+9,Canadian Grand Prix,ricciardo,rb,2,43,23.86,-0.849499999999999
+9,Canadian Grand Prix,sainz,ferrari,2,43,24.125,-0.5844999999999985
+9,Canadian Grand Prix,perez,red_bull,2,43,24.423,-0.2865000000000002
+9,Canadian Grand Prix,piastri,mclaren,2,44,23.476,-1.2334999999999994
+9,Canadian Grand Prix,alonso,aston_martin,2,44,24.346,-0.3634999999999984
+9,Canadian Grand Prix,tsunoda,rb,1,44,25.569,0.8595000000000006
+9,Canadian Grand Prix,stroll,aston_martin,2,44,25.025,0.3155000000000001
+9,Canadian Grand Prix,ocon,alpine,1,44,24.495,-0.21449999999999747
+9,Canadian Grand Prix,albon,williams,2,44,24.804,0.09450000000000003
+9,Canadian Grand Prix,hulkenberg,haas,3,44,24.751,0.04150000000000276
+9,Canadian Grand Prix,max_verstappen,red_bull,2,45,24.246,-0.4634999999999998
+9,Canadian Grand Prix,russell,mercedes,2,45,25.431,0.7215000000000025
+9,Canadian Grand Prix,norris,mclaren,2,47,23.983,-0.7264999999999979
+9,Canadian Grand Prix,zhou,sauber,3,52,28.375,3.6655000000000015
+9,Canadian Grand Prix,russell,mercedes,3,54,28.157,3.4475000000000016
+9,Canadian Grand Prix,hamilton,mercedes,3,54,28.817,4.107500000000002
+9,Canadian Grand Prix,kevin_magnussen,haas,4,54,26.845,2.1355000000000004
+10,Spanish Grand Prix,zhou,sauber,1,9,22.523,0.22299999999999898
+10,Spanish Grand Prix,tsunoda,rb,1,9,22.064,-0.23600000000000065
+10,Spanish Grand Prix,kevin_magnussen,haas,1,10,23.36,1.0599999999999987
+10,Spanish Grand Prix,bottas,sauber,1,11,22.744,0.44399999999999906
+10,Spanish Grand Prix,hulkenberg,haas,1,12,22.722,0.4220000000000006
+10,Spanish Grand Prix,ocon,alpine,1,13,21.834,-0.4660000000000011
+10,Spanish Grand Prix,perez,red_bull,1,13,22.181,-0.11899999999999977
+10,Spanish Grand Prix,gasly,alpine,1,14,26.097,3.7970000000000006
+10,Spanish Grand Prix,sargeant,williams,1,14,22.401,0.10099999999999909
+10,Spanish Grand Prix,russell,mercedes,1,15,25.023,2.722999999999999
+10,Spanish Grand Prix,sainz,ferrari,1,15,22.194,-0.10600000000000165
+10,Spanish Grand Prix,hamilton,mercedes,1,16,21.84,-0.46000000000000085
+10,Spanish Grand Prix,ricciardo,rb,1,16,22.364,0.06400000000000006
+10,Spanish Grand Prix,max_verstappen,red_bull,1,17,21.544,-0.7560000000000002
+10,Spanish Grand Prix,stroll,aston_martin,1,17,21.88,-0.4200000000000017
+10,Spanish Grand Prix,albon,williams,1,18,23.248,0.9480000000000004
+10,Spanish Grand Prix,alonso,aston_martin,1,19,21.957,-0.34299999999999997
+10,Spanish Grand Prix,piastri,mclaren,1,21,22.224,-0.07600000000000051
+10,Spanish Grand Prix,norris,mclaren,1,23,21.618,-0.6820000000000022
+10,Spanish Grand Prix,leclerc,ferrari,1,24,22.26,-0.03999999999999915
+10,Spanish Grand Prix,tsunoda,rb,2,27,22.084,-0.21600000000000108
+10,Spanish Grand Prix,bottas,sauber,2,28,22.963,0.6630000000000003
+10,Spanish Grand Prix,kevin_magnussen,haas,2,29,28.967,6.666999999999998
+10,Spanish Grand Prix,perez,red_bull,2,31,21.464,-0.8360000000000021
+10,Spanish Grand Prix,sargeant,williams,2,34,22.506,0.20599999999999952
+10,Spanish Grand Prix,russell,mercedes,2,36,22.7,0.3999999999999986
+10,Spanish Grand Prix,sainz,ferrari,2,36,22.249,-0.05100000000000193
+10,Spanish Grand Prix,ocon,alpine,2,37,21.921,-0.37900000000000134
+10,Spanish Grand Prix,stroll,aston_martin,2,37,23.381,1.0809999999999995
+10,Spanish Grand Prix,gasly,alpine,2,38,21.687,-0.6129999999999995
+10,Spanish Grand Prix,hulkenberg,haas,2,38,22.518,0.21799999999999997
+10,Spanish Grand Prix,zhou,sauber,2,41,24.253,1.9529999999999994
+10,Spanish Grand Prix,ricciardo,rb,2,42,22.108,-0.19200000000000017
+10,Spanish Grand Prix,hamilton,mercedes,2,43,21.603,-0.6969999999999992
+10,Spanish Grand Prix,max_verstappen,red_bull,2,44,22.34,0.03999999999999915
+10,Spanish Grand Prix,albon,williams,2,43,21.892,-0.40800000000000125
+10,Spanish Grand Prix,tsunoda,rb,3,44,22.564,0.26399999999999935
+10,Spanish Grand Prix,alonso,aston_martin,2,45,22.571,0.2710000000000008
+10,Spanish Grand Prix,piastri,mclaren,2,46,22.42,0.120000000000001
+10,Spanish Grand Prix,norris,mclaren,2,47,22.631,0.3309999999999995
+10,Spanish Grand Prix,leclerc,ferrari,2,47,21.624,-0.6760000000000019
+10,Spanish Grand Prix,perez,red_bull,3,49,21.472,-0.8279999999999994
